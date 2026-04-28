@@ -1,0 +1,43 @@
+LICENSE.txt
+
+PSX-STYLE 3D ASSETS – STANDARD LICENSE  
+Author: Async System
+Website: https://asyncsystem.itch.io
+License Version: 1.0  
+Last Updated: June 2025
+
+---
+
+PERMITTED USES:
+You are allowed to use these assets for:
+
+- Commercial and non-commercial projects
+- Games, videos, animations, apps, and interactive media
+- Personal, indie, or studio projects
+- Modifying or combining them with your own assets
+
+---
+
+RESTRICTIONS:
+You are NOT allowed to:
+
+- Resell or redistribute the original files (even if modified)
+- Upload to any asset store (e.g. Unity, Unreal, etc.)
+- Include raw files in other downloadable packs or templates
+- Claim the assets as your own original creation
+
+---
+
+ATTRIBUTION:
+Attribution is NOT required, but appreciated.
+
+Suggested credit:  
+"3D assets by Async System – https://asyncsystem.itch.io"
+
+---
+
+CONTACT:
+For extended commercial licensing, studio use, or commissions, contact:  
+asyncsystem@mailo.fr
+
+---
