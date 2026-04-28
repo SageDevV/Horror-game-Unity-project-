@@ -1,5 +1,3 @@
-# My project
-
 Projeto Unity com foco em movimentacao em primeira pessoa, interacao com ambiente e uma rotina simples de estacionamento automatico.
 
 ## Estrutura principal
